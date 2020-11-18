@@ -1,1 +1,1 @@
-![KRAVSPECIFIKATIONER](https://e-learn.sdu.dk/bbcswebdav/pid-6120577-dt-content-rid-11609766_2/courses/T510024101-1-E20/Kravspecifikation.pdf)
+<https://e-learn.sdu.dk/bbcswebdav/pid-6120577-dt-content-rid-11609766_2/courses/T510024101-1-E20/Kravspecifikation.pdf>
