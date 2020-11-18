@@ -1,1 +1,1 @@
-s
+Vi kan se at de der har lavet UML diagrammet har valgt at have en klasse, der giver de forskellige objekter ID'er, vi har valgt at hver klasse har en metode der 'gettet' og 'setter' ID.
